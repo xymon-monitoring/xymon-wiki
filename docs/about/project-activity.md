@@ -1,16 +1,16 @@
 # Project activity
 
-Generated 2026-11-01 by `tools/project-activity.sh`, from the GitHub API, over the pull requests opened since 2025-11-01. No person is named here; the numbers are counts. What each one counts is at the end, under [How this is counted](#how-this-is-counted).
+Generated 2026-12-02 by `tools/project-activity.sh`, from the GitHub API, over the pull requests opened since 2025-12-02. No person is named here; the numbers are counts. What each one counts is at the end, under [How this is counted](#how-this-is-counted).
 
 ## Summary
 
 Each line is one question about the project, with a light: 🟢 fine, 🟡 watch, 🔴 needs people. What each light means by the numbers is under [How this is counted](#how-this-is-counted).
 
-- 🔴 **Review does not keep up with what arrives.** Of the 348 `xymon` pull requests that became ready for review since July, 148 were approved (43%).
-- 🔴 **Pull requests wait a long time.** 42 of the 83 now waiting for an approval have waited more than a month.
-- 🟡 **Review rests on few people.** 4 people do 80% of the reviewing; the busiest does 33% of it.
-- 🟢 **No code is merged without a review.** Since 2026-09-13, when `CONTRIBUTING.md` wrote the review rule down, no code changes were merged in `xymon` without an approval.
-- 🟡 **Few new contributors arrive.** 1 of the 3 people who opened a pull request in the last three months was new.
+- 🔴 **Review does not keep up with what arrives.** Of the 568 `xymon` pull requests that became ready for review since August, 306 were approved (54%).
+- 🟡 **Pull requests wait a long time.** 12 of the 48 now waiting for an approval have waited more than a month.
+- 🟡 **Review rests on few people.** 4 people do 80% of the reviewing; the busiest does 39% of it.
+- 🔴 **Code is merged without a review.** Since 2026-09-13, when `CONTRIBUTING.md` wrote the review rule down, 26 code changes were merged in `xymon` without an approval.
+- 🟡 **Few new contributors arrive.** 2 of the 5 people who opened a pull request in the last three months were new.
 
 ## Help wanted
 
@@ -18,11 +18,11 @@ Review is the project's bottleneck, and everyone is welcome to help fill the gap
 
 | | Value |
 |---|---|
-| Review requests arriving in `xymon` in a typical month (median of the last four whole months) | 81 |
-| Approvals one active reviewer gives in a month (median, same months) | 6.1 |
-| Reviewers active in a month (median, same months) | 4 |
-| Reviewers needed to keep up (estimate) | 14 — about 10 missing |
-| Pull request authors in the last three months / of them new | 3 / 1 |
+| Review requests arriving in `xymon` in a typical month (median of the last four whole months) | 129 |
+| Approvals one active reviewer gives in a month (median, same months) | 15.5 |
+| Reviewers active in a month (median, same months) | 3.5 |
+| Reviewers needed to keep up (estimate) | 9 — about 6 missing |
+| Pull request authors in the last three months / of them new | 5 / 2 |
 
 The estimate divides the arrivals by one reviewer's pace; it is a range read from a few months, not a target.
 
@@ -40,10 +40,10 @@ Bars: pull requests that became ready for review. Line: approvals. The gap betwe
 %%{init: {"themeVariables": {"xyChart": {"plotColorPalette": "#3b6fd8, #e07b2a"}}}}%%
 xychart-beta
     title "Review requests and approvals, by month"
-    x-axis ["2026-01", "2026-02", "2026-03", "2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11"]
-    y-axis "Pull requests" 0 --> 175
-    bar [22, 9, 2, 4, 22, 41, 52, 148, 38, 110, 0]
-    line [10, 9, 0, 2, 10, 17, 26, 96, 5, 21, 0]
+    x-axis ["2026-01", "2026-02", "2026-03", "2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11", "2026-12"]
+    y-axis "Pull requests" 0 --> 315
+    bar [22, 9, 2, 4, 22, 41, 52, 148, 38, 110, 272, 3]
+    line [10, 9, 0, 2, 10, 17, 26, 96, 5, 21, 184, 0]
 ```
 
 | Month | Became ready | Approved | Merged | Merged without an approval: allowed | needing a review | Reviews | Reviewers |
@@ -58,40 +58,41 @@ xychart-beta
 | 2026-08 | 148 | 96 | 108 | 12 | 0 | 111 | 4 |
 | 2026-09 | 38 | 5 | 14 | 9 | 0 | 5 | 4 |
 | 2026-10 | 110 | 21 | 87 | 66 | 0 | 29 | 3 |
-| 2026-11 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 2026-11 | 272 | 184 | 309 | 100 | 26 | 264 | 3 |
+| 2026-12 | 3 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 Each column counts by its own date: became ready, approved and reviewed in that month, or merged in that month; months before the first pull request in the window are left out. **Reviews** counts every review, approving or not. **Allowed** is what the merge table lets a maintainer merge without a review, as [How this is counted](#how-this-is-counted) says; **needing a review** is code merged without one. The summary counts from 2026-09-13, the day `CONTRIBUTING.md` wrote the review rule down; the column classifies every month the same way.
 
 Reviews submitted, by reviewer; each column is one person.
 
-| Reviewer | #1 | #2 | #3 | #4 | #5 | #6 | #7 | #8 | #9 | #10 |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Reviews | 87 | 56 | 51 | 33 | 30 | 3 | 1 | 1 | 1 | 1 |
+| Reviewer | #1 | #2 | #3 | #4 | #5 | #6 | #7 | #8 | #9 | #10 | #11 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Reviews | 209 | 93 | 87 | 74 | 33 | 30 | 4 | 1 | 1 | 1 | 1 |
 
 ## Waiting for review
 
 | Measure | Value |
 |---|---|
-| Waiting now | 83 |
-| Waiting: median / mean / longest | 32 days / 51.6 days / 156.6 days |
-| More than 30 / 90 days | 42 / 11 |
+| Waiting now | 48 |
+| Waiting: median / mean / longest | 7.3 days / 41.8 days / 195.2 days |
+| More than 30 / 90 days | 12 / 11 |
 
 ```mermaid
 %%{init: {"themeVariables": {"xyChart": {"plotColorPalette": "#3b6fd8, #e07b2a"}}}}%%
 xychart-beta
     title "Ready pull requests waiting, by time waited"
     x-axis ["under 7 days", "7 to 30 days", "30 to 90 days", "over 90 days"]
-    y-axis "Pull requests" 0 --> 45
-    bar [3, 38, 31, 11]
+    y-axis "Pull requests" 0 --> 25
+    bar [21, 15, 1, 11]
 ```
 
 Waiting longest, oldest first — a reviewer is welcome on any of them:
 
-- [xymon#111](https://github.com/xymon-monitoring/xymon/pull/111) — build: drop the make-era platform targets nobody builds (#85) (156.6 days)
-- [xymon#135](https://github.com/xymon-monitoring/xymon/pull/135) — build: make SNMP a configure option like RRD, SSL and LDAP, still off by default (153.8 days)
-- [xymon#150](https://github.com/xymon-monitoring/xymon/pull/150) — xymon-snmpcollect: stop polling the next IP when an agent answers NOSUCHNAME (143.6 days)
-- [xymon#151](https://github.com/xymon-monitoring/xymon/pull/151) — svcstatus: stop the trends-page locator redirect loop with SKIPLOC (TBT 44) (143.6 days)
-- [xymon#152](https://github.com/xymon-monitoring/xymon/pull/152) — do_rrd: remember an RRD exists instead of stat()ing it every update (TBT 214, devel f106d8840) (143.6 days)
+- [xymon#93](https://github.com/xymon-monitoring/xymon/pull/93) — lib: size each PCRE2 match block from its pattern, and free it on every path (195.2 days)
+- [xymon#150](https://github.com/xymon-monitoring/xymon/pull/150) — xymon-snmpcollect: stop polling the next IP when an agent answers NOSUCHNAME (174.1 days)
+- [xymon#151](https://github.com/xymon-monitoring/xymon/pull/151) — svcstatus: stop the trends-page locator redirect loop with SKIPLOC (TBT 44) (174.1 days)
+- [xymon#152](https://github.com/xymon-monitoring/xymon/pull/152) — do_rrd: remember an RRD exists instead of stat()ing it every update (TBT 214, devel f106d8840) (174.1 days)
+- [xymon#154](https://github.com/xymon-monitoring/xymon/pull/154) — do_rrd: check the host RRD directory only when creating a file (TBT 187, devel f106d8840) (169.1 days)
 
 ## Pull requests by repository
 
@@ -99,13 +100,16 @@ Only `xymon` asks for a review before a merge; the other repositories take direc
 
 | Repository | Opened | Merged | Merged with an approval | Merged without | Closed unmerged | Open |
 |---|---|---|---|---|---|---|
-| `xymon` | 465 | 285 | 195 | 90 | 79 | 101 |
-| `xymon-rpm` | 102 | 96 | 0 | 96 | 3 | 3 |
+| `xymon` | 739 | 594 | 378 | 216 | 103 | 42 |
+| `xymon-plugins` | 178 | 169 | 1 | 168 | 2 | 7 |
+| `xymon-rpm` | 139 | 132 | 0 | 132 | 4 | 3 |
+| `xymon-experimental` | 62 | 61 | 0 | 61 | 0 | 1 |
+| `homebrew-xymon` | 46 | 44 | 0 | 44 | 1 | 1 |
 | `xymon-wiki` | 30 | 29 | 0 | 29 | 1 | 0 |
-| `homebrew-xymon` | 23 | 22 | 0 | 22 | 0 | 1 |
-| `xymon-experimental` | 19 | 19 | 0 | 19 | 0 | 0 |
+| `xymon-apt` | 13 | 13 | 0 | 13 | 0 | 0 |
+| `xymon-facelift` | 11 | 7 | 3 | 4 | 0 | 4 |
 
-3 smaller repositories with fewer than 10 pull requests are left out: `xymon-client-windows-powershell`, `xymon-discussion-public`, `xymon-plugins`.
+3 smaller repositories with fewer than 10 pull requests are left out: `xymon-client-windows-powershell`, `xymon-discussion-public`, `xymon-tool-dialect`.
 
 ## How this is counted
 
